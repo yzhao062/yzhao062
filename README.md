@@ -4,7 +4,7 @@
 
 # Yue Zhao (赵越)
 
-**Building auditable AI systems: detection, verification, control, and cost**
+**Building auditable AI systems: detection, verification, auditing, and risk**
 
 USC Assistant Professor · <!-- [Auditable AI paused 2026-09] Founder of Auditable AI · -->Open-source author
 
@@ -30,7 +30,7 @@ I founded and edit **Audit Commons**, an independent news and learning site abou
 [Latest updates](https://auditcommons.org/latest/) · [Learn](https://auditcommons.org/learn/) · [Resources](https://auditcommons.org/resources/) · [中文版](https://auditcommons.org/zh/)
 
 > [!NOTE]
-> Assistant Professor at USC Computer Science, PI of the **FORTIS Lab**, and Associate Co-Director of the **USC Institute on Ethics and Trust in Computing** for 2026-2027. I received my Ph.D. from Carnegie Mellon University's Heinz College of Information Systems and Public Policy in 2023. I research, build, and open-source the methods, benchmarks, and infrastructure that **make AI systems auditable**. Four questions carry that work: the data going in, the output coming out, the action taken, and the loss that could follow. Creator of **PyOD**, the canonical Python anomaly-detection library, named by OpenAI and used by Apache Beam, Amazon, Walmart, Databricks, and the European Space Agency. Across the projects I lead or co-author: **30k+ GitHub stars and 65M+ downloads** (September 2026), including PyOD, ADBench, TrustLLM, agent-audit, and Aegis. Author of over 80 peer-reviewed papers with ~14k Google Scholar citations. Co-authored work (TrustLLM) is cited in a **U.S. Senate HSGAC report, NIST AI 100-2e2025, and the International AI Safety Report 2026**. <!-- [Auditable AI paused 2026-09] To restore, uncomment and change "I serve" below back to "I also serve": I am founding [Auditable AI](https://auditable.run), the auditable layer for AI agents. -->I serve as Chief Scientific Advisor to [Figwork](https://www.figwork.ai/), an AI platform for early-career talent.
+> Assistant Professor at USC Computer Science, PI of the **FORTIS Lab**, and Associate Co-Director of the **USC Institute on Ethics and Trust in Computing** for 2026-2027. I received my Ph.D. from Carnegie Mellon University's Heinz College of Information Systems and Public Policy in 2023. I research, build, and open-source the methods, benchmarks, and infrastructure that **make AI systems auditable**. Four questions carry that work: the data going in, the output coming out, the action taken, and the loss that could follow. Creator of **PyOD**, the canonical Python anomaly-detection library, named by OpenAI and used by Apache Beam, Walmart, Databricks, and the European Space Agency. Across the projects I lead or co-develop: **30k+ GitHub stars and 65M+ downloads** (September 2026), including PyOD, ADBench, TrustLLM, agent-audit, and Aegis. Author of over 80 peer-reviewed papers with ~14k Google Scholar citations. Co-authored work (TrustLLM) is cited in a **U.S. Senate HSGAC report, NIST AI 100-2e2025, and the 2025 and 2026 International AI Safety Reports**. <!-- [Auditable AI paused 2026-09] To restore, uncomment and change "I serve" below back to "I also serve": I am founding [Auditable AI](https://auditable.run), the auditable layer for AI agents. -->I serve as Chief Scientific Advisor to [Figwork](https://www.figwork.ai/), an AI platform for early-career talent.
 
 ---
 
@@ -42,7 +42,7 @@ Methodologically, this work extends my prior research on **anomaly and outlier d
 
 The same four directions the [homepage](https://viterbi-web.usc.edu/~yzhao010/) states, listed here with the agent work first:
 
-- 🤖 **Auditing of Action: Auditability and Control of Agent Systems.** Auditability frameworks ([Auditable Agents](https://doi.org/10.1145/3806096.3844816), [`auditable`](https://github.com/yzhao062/auditable)), runtime control that intercepts tool calls before they fire ([Aegis](https://github.com/Justin0504/Aegis)), and static over-privilege scanning ([agent-audit](https://github.com/HeadyZhang/agent-audit)) with its benchmark ([FORTIS](https://arxiv.org/abs/2605.09163)). Also post-run failure localization in multi-agent systems ([GRADE](https://arxiv.org/abs/2606.22741)) and agent-specific failure modes: over-privilege and cross-user contamination. [The Autonomy Tax](https://arxiv.org/abs/2603.19423) measures what defense training against prompt injection costs an agent's ability to finish multi-step tasks, and [DyFlow](https://openreview.net/forum?id=0pbUfmwNTy) constructs agent workflows as a run proceeds.
+- 🤖 **Auditing of Action: Auditability and Control of Agent Systems.** Auditability frameworks ([Auditable Agents](https://doi.org/10.1145/3806096.3844816), [`auditable`](https://github.com/yzhao062/auditable)), runtime control that intercepts tool calls before they fire ([Aegis](https://github.com/Justin0504/Aegis)), and static over-privilege scanning ([agent-audit](https://github.com/HeadyZhang/agent-audit)) with its benchmark ([FORTIS](https://arxiv.org/abs/2605.09163)). Also post-run failure localization in multi-agent systems ([GRADE](https://arxiv.org/abs/2606.22741)) and agent-specific failure modes: over-privilege and cross-user contamination. [The Autonomy Tax](https://arxiv.org/abs/2603.19423) measures what defense training against prompt injection costs an agent's ability to finish multi-step tasks, and [DyFlow](https://openreview.net/forum?id=0pbUfmwNTy) constructs agent workflows as a run proceeds. The [Auditable AI Ecosystem](https://viterbi-web.usc.edu/~yzhao010/ecosystem.html) collects our agent-auditing frameworks, tools, and benchmarks, from before deployment to after a run.
 - 🧠 **Verification of Output: Trust and Robustness of Foundation Models.** Jailbreak detection for vision-language models, causal analysis of hallucination, query-agnostic attacks on retrieval-augmented generation, LLM-as-anomaly-detector benchmarks, and category-adaptive safety alignment. [Bandit routing](https://arxiv.org/abs/2510.07429) treats the choice of which model answers as an online cost-quality decision.
 - 📊 **Detection in Data: Anomaly and Out-of-Distribution Detection.** PyOD ecosystem, ADBench, automatic OOD detector selection, modality-specific OOD methods, and few-shot cross-domain OOD detection. [SUOD](https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html) and the GPU-accelerated [TOD](https://www.vldb.org/pvldb/vol16/p546-zhao.pdf) cut the compute cost of running many detectors at scale.
 - 📉 **Modeling of Risk: Agent Risk, Loss, and Decision-Making.** A developing direction that connects behavioral evidence to the likelihood and severity of losses in a specified deployment. It studies how risk changes as agents, tools, and workflows evolve, and how estimates could inform deployment decisions, risk controls, and insurance underwriting.
@@ -55,7 +55,7 @@ Beyond a system's behavior, I study its real-world impact: how LLMs and agents c
 
 ## Open Source
 
-**30k+ GitHub stars and 60M+ downloads across the projects I lead or co-author** (September 2026). Featured below (full list on the [homepage](https://viterbi-web.usc.edu/~yzhao010/opensource.html)):
+**30k+ GitHub stars and 65M+ downloads across the projects I lead or co-develop** (September 2026). Featured below (full list on the [homepage](https://viterbi-web.usc.edu/~yzhao010/opensource.html)):
 
 | Project | Audit question / role | Stars | What It Does |
 |---|---|---|---|
@@ -69,7 +69,7 @@ Beyond a system's behavior, I study its real-world impact: how LLMs and agents c
 | [**agent-style**](https://github.com/yzhao062/agent-style) | Supporting tooling | [![agent-style GitHub stars](https://img.shields.io/github/stars/yzhao062/agent-style?style=flat&label=%20&color=990000)](https://github.com/yzhao062/agent-style) | 21 writing rules loaded into AI agents at generation time. |
 
 > [!TIP]
-> **External adoption of PyOD.** Named by [OpenAI](https://openai.com/careers/technical-intelligence-analyst-san-francisco/) as expected operational tooling, shipped as a first-class ModelHandler in [Apache Beam](https://github.com/apache/beam/blob/master/sdks/python/apache_beam/ml/anomaly/detectors/pyod_adapter.py) (Apache Software Foundation), running the live-traffic alerting subsystem in [PostHog](https://github.com/PostHog/posthog/tree/master/posthog/tasks/alerts/detectors/pyod_detectors), the canonical anomaly-detection flavor in [MLflow](https://github.com/mlflow/mlflow/blob/master/docs/docs/classic-ml/community-model-flavors/index.mdx) community-flavor docs, and embedded in [Genentech (Roche)](https://github.com/Genentech/data-detective) drug-discovery validators. It is also used by Amazon, Walmart, and Databricks, runs inside published procurement audits by the Brazilian federal government, and is deployed in a UK Government care service. 5,560 public repositories and 159 packages depend on PyOD (August 2026 snapshot). The U.S. DoD CDAO lists PyOD; ESA OPS-SAT flies it for spacecraft anomaly detection. PyOD is the subject of five published books and is cited in 49 patents.
+> **External adoption of PyOD.** Named by [OpenAI](https://openai.com/careers/technical-intelligence-analyst-san-francisco/) as expected operational tooling, shipped as a first-class ModelHandler in [Apache Beam](https://github.com/apache/beam/blob/master/sdks/python/apache_beam/ml/anomaly/detectors/pyod_adapter.py) (Apache Software Foundation), running the live-traffic alerting subsystem in [PostHog](https://github.com/PostHog/posthog/tree/master/posthog/tasks/alerts/detectors/pyod_detectors), the canonical anomaly-detection flavor in [MLflow](https://github.com/mlflow/mlflow/blob/master/docs/docs/classic-ml/community-model-flavors/index.mdx) community-flavor docs, and embedded in [Genentech (Roche)](https://github.com/Genentech/data-detective) drug-discovery validators. It is also used by Walmart and Databricks, runs inside published procurement audits by the Brazilian federal government, and is deployed in a UK Government care service. About 5,567 public repositories and 160 packages depend on PyOD (September 2026 snapshot). The U.S. DoD CDAO lists PyOD; ESA OPS-SAT flies it for spacecraft anomaly detection. PyOD is the subject of five published books. The anomaly-detection tools I lead or co-develop are named or cited in 233 patents.
 
 <details>
 <summary><b>Other Notable Projects</b></summary>
@@ -92,7 +92,7 @@ Beyond a system's behavior, I study its real-world impact: how LLMs and agents c
 
 I lead the [FORTIS Lab](https://viterbi-web.usc.edu/~yzhao010/lab.html) at USC, working on auditable AI systems, anomaly detection, and foundation-model trust, with a team of PhD, master's, and undergraduate researchers.
 
-My awards include the NVIDIA Academic Grant Program Award, multiple Amazon Research Awards, the Capital One Research Award, and the Foresight Institute AI for Safety & Science Nodes Grant. NSF grants and a Meta sponsored research agreement fund the lab alongside them. AAAI selected me for New Faculty Highlights.
+My awards include the NVIDIA Academic Grant Program Award, multiple Amazon Research Awards, the Capital One Research Award, and the Foresight Institute AI for Safety & Science Nodes Grant. NSF grants and a Meta-sponsored research agreement fund the lab alongside them. AAAI selected me for New Faculty Highlights.
 
 ---
 
@@ -104,7 +104,7 @@ Founder & Maintainer of **[博士栈 · CSPhD.org](https://csphd.org)**, a non-p
 
 ## Contact
 
-- 🌐 [Homepage](https://viterbi-web.usc.edu/~yzhao010/) · [Google Scholar](https://scholar.google.com/citations?user=zoGDYsoAAAAJ) · [LinkedIn](https://www.linkedin.com/in/yzhao062/)
+- 🌐 [Homepage](https://viterbi-web.usc.edu/~yzhao010/) · [Google Scholar](https://scholar.google.com/citations?user=zoGDYsoAAAAJ) · [LinkedIn](https://www.linkedin.com/in/yzhao062/) · [X](https://x.com/yzhao010)
 - ✉️ `yue.z [AT] usc.edu`
 <!-- [Auditable AI paused 2026-09] - 💼 Auditable AI, for investors and design partners: [hello@auditable.run](mailto:hello@auditable.run) -->
 
