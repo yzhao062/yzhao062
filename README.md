@@ -4,7 +4,7 @@
 
 # Yue Zhao (赵越)
 
-**Building auditable AI systems: detection, verification, auditing, and risk**
+**Studying auditable AI systems: detection, verification, auditing, and risk**
 
 USC Assistant Professor · <!-- [Auditable AI paused 2026-09] Founder of Auditable AI · -->Open-source author
 
@@ -30,7 +30,7 @@ I founded and edit **Audit Commons**, an independent news and learning site abou
 [Latest updates](https://auditcommons.org/latest/) · [Learn](https://auditcommons.org/learn/) · [Resources](https://auditcommons.org/resources/) · [中文版](https://auditcommons.org/zh/)
 
 > [!NOTE]
-> Assistant Professor at USC Computer Science, PI of the **FORTIS Lab**, and Associate Co-Director of the **USC Institute on Ethics and Trust in Computing**. My research focuses on **auditing AI agents to assess their risks and improve their safety**. I created **PyOD**. I have authored over 100 peer-reviewed papers. The projects I lead or co-develop have **30k+ GitHub stars and 70M+ downloads**. Applications range from anomaly detection in telemetry from the European Space Agency’s OPS-SAT satellite to outlier detection in official statistics at Germany’s central bank and scientific research at Oak Ridge National Laboratory. In industry, Genentech has integrated ADBench into its open-source data validation framework, while OpenAI has listed PyOD among the technical qualifications in its job postings. My anomaly detection tools are named or cited in 251 patents. My collaborative work on TrustLLM has been cited in reports by a U.S. Senate committee and NIST, as well as in two consecutive editions of the International AI Safety Report. I have worked as a scientist and advisor at several startups.
+> Assistant Professor at USC Computer Science, PI of the **FORTIS Lab**, and Associate Co-Director of the **USC Institute on Ethics and Trust in Computing**. My research develops the **science of auditing** AI agents to assess their risks and improve their safety. I created **PyOD**. I have authored over 100 peer-reviewed papers. The projects I lead or co-develop have **30k+ GitHub stars and 70M+ downloads**. Applications range from anomaly detection in telemetry from the European Space Agency’s OPS-SAT satellite to outlier detection in official statistics at Germany’s central bank and scientific research at Oak Ridge National Laboratory. In industry, Genentech has integrated ADBench into its open-source data validation framework, while OpenAI has listed PyOD among the technical qualifications in its job postings. My anomaly detection tools are named or cited in 251 patents. My collaborative work on TrustLLM has been cited in reports by a U.S. Senate committee and NIST, as well as in two consecutive editions of the International AI Safety Report. I have worked as a scientist and advisor at several startups.
 
 ---
 
