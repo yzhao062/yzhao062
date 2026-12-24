@@ -48,7 +48,7 @@ Our work on [agent risk](https://arxiv.org/abs/2610.16280) asks what past runs t
 
 How can we find outliers when few or no examples are labeled? We build [PyOD](https://github.com/yzhao062/pyod) to run detectors, [ADBench](https://github.com/Minqi824/ADBench) to compare them, and [MetaOD](https://github.com/yzhao062/metaod) to select a detector for a new dataset. [SUOD](https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html) and [TOD](https://www.vldb.org/pvldb/vol16/p546-zhao.pdf) reduce the cost of running many detectors.
 
-**AI for Science.** Across the [natural sciences](https://arxiv.org/abs/2506.17609) and [social sciences](https://arxiv.org/abs/2609.38392), we ask what an AI model that reproduces a pattern can tell us about the process that produced it.
+**AI for Science.** Across the [natural sciences](https://arxiv.org/abs/2506.17609) and [social sciences](https://arxiv.org/abs/2601.05437), we ask what an AI model that reproduces a pattern can tell us about the process that produced it.
 
 ---
 
