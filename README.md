@@ -25,12 +25,13 @@ I created [PyOD](https://github.com/yzhao062/pyod) to make it easy to compare ou
 
 | Task | Start here |
 | :--- | :--- |
-| Record what an agent relied on and replay its decisions | [**auditable**](https://github.com/yzhao062/auditable) |
-| Trace which earlier actions a decision depended on | [**GRADE**](https://github.com/yzhao062/grade) |
+| Compare auditing methods before, during, and after a run | [**auditable**](https://github.com/yzhao062/auditable) |
+| Load datasets and traces in a common format | [**agentpile**](https://github.com/yzhao062/agentpile) |
+| Reconstruct execution order and dependencies from a trace | [**GRADE**](https://github.com/yzhao062/grade) |
 | Test when an auditor could first catch a failure | [**CatchBench**](https://github.com/yzhao062/catchbench) |
-| Assess the risk of a new capability using past runs | [**agent-risk**](https://github.com/yzhao062/agent-risk) |
+| Check what past runs reveal about a proposed change | [**agent-risk**](https://github.com/yzhao062/agent-risk) |
 
-Our paper [Auditable Agents](https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html) defines five dimensions of auditability. [Insurable Agents](https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html) asks how an insurer can evaluate a claim when the insured party supplies the evidence.
+For a static check before deployment, try [Agent Audit](https://github.com/HeadyZhang/agent-audit) by [Haiyue Zhang](https://headyzhang.github.io) and colleagues. Our paper [Auditable Agents](https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html) defines five dimensions of auditability. [Insurable Agents](https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html) asks how an insurer can evaluate a claim when the insured party supplies the evidence.
 
 ### [The Social Development of AI Agents](https://viterbi-web.usc.edu/~yzhao010/#social-development)
 
@@ -47,7 +48,7 @@ Our paper [Auditable Agents](https://viterbi-web.usc.edu/~yzhao010/auditable-age
 
 | Task | Projects I lead or contribute to |
 | :--- | :--- |
-| Inspect agent traces and check tool permissions | [agentpile](https://github.com/yzhao062/agentpile) · [Agent Audit](https://github.com/HeadyZhang/agent-audit) · [Aegis](https://github.com/Justin0504/Aegis) |
+| Check tool calls before execution | [Aegis](https://github.com/Justin0504/Aegis) |
 | Find papers and software | [Auditable AI resources](https://github.com/yzhao062/awesome-auditable-ai) · [Anomaly detection resources](https://github.com/yzhao062/anomaly-detection-resources) |
 | Automate or scale anomaly detection | [AD-AGENT](https://github.com/USC-FORTIS/AD-AGENT) · [SUOD](https://github.com/yzhao062/SUOD) · [TOD](https://github.com/yzhao062/pytod/) |
 | Evaluate language models or drug discovery models | [TrustLLM](https://github.com/HowieHwong/TrustLLM) · [Therapeutics Data Commons](https://github.com/mims-harvard/TDC) |
