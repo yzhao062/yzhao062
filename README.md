@@ -4,7 +4,7 @@
 
 # Yue Zhao (赵越)
 
-**AI Auditing and Anomaly Detection at USC**
+**AI Agent Auditing, Agent Behavior, and Anomaly Detection at USC**
 
 USC Assistant Professor · <!-- [Auditable AI paused 2026-09] Founder of Auditable AI · -->Open-source author
 
@@ -30,13 +30,13 @@ I founded and edit **Audit Commons**, an independent news and learning site abou
 [Latest updates](https://auditcommons.org/latest/) · [Learn](https://auditcommons.org/learn/) · [Resources](https://auditcommons.org/resources/) · [中文版](https://auditcommons.org/zh/)
 
 > [!NOTE]
-> Assistant Professor at USC Computer Science, PI of the **FORTIS Lab**, and Associate Co-Director of the **USC Institute on Ethics and Trust in Computing**. I study how to audit AI agents, detect anomalies, and use AI in the natural and social sciences. I created **PyOD** and have authored over 100 peer-reviewed papers. The projects I lead or co-develop have **30k+ GitHub stars and 70M+ downloads**. Applications range from anomaly detection in telemetry from the European Space Agency’s OPS-SAT satellite to outlier detection in official statistics at Germany’s central bank and scientific research at Oak Ridge National Laboratory. In industry, Genentech has integrated ADBench into its open-source data validation framework, while OpenAI has listed PyOD among the technical qualifications in its job postings. My anomaly detection tools are named or cited in 259 patents. My collaborative work on TrustLLM has been cited in reports by a U.S. Senate committee and NIST, as well as in two consecutive editions of the International AI Safety Report. I have worked as a scientist and advisor at several startups.
+> Assistant Professor at USC Computer Science, PI of the **FORTIS Lab**, and Associate Co-Director of the **USC Institute on Ethics and Trust in Computing**. I study how to audit AI agents and detect anomalies in data. My lab is now exploring how people and agents shape one another’s behavior over time. I created **PyOD** and have authored over 100 peer-reviewed papers. The projects I lead or co-develop have **30k+ GitHub stars and 70M+ downloads**. Applications range from anomaly detection in telemetry from the European Space Agency’s OPS-SAT satellite to outlier detection in official statistics at Germany’s central bank and scientific research at Oak Ridge National Laboratory. In industry, Genentech has integrated ADBench into its open-source data validation framework, while OpenAI has listed PyOD among the technical qualifications in its job postings. My anomaly detection tools are named or cited in 259 patents. My collaborative work on TrustLLM has been cited in reports by a U.S. Senate committee and NIST, as well as in two consecutive editions of the International AI Safety Report. I have worked as a scientist and advisor at several startups.
 
 ---
 
 ## Research
 
-Can we infer what *should* happen from what *usually* happens? An AI agent can violate a user’s instructions without doing anything unusual, and a rare action may be exactly what the user requested. My lab leads two open-source research ecosystems at USC.
+I study the behavior and risks of AI agents. My lab develops methods to audit their actions and investigates how people and agents adapt to each other. We continue to develop algorithms and open-source tools for anomaly detection, a longtime focus of my work.
 
 ### [The Auditable AI Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#ecosystem)
 
@@ -44,11 +44,13 @@ We develop the **science of auditing** AI agents. What must an agent record so w
 
 Our work on [agent risk](https://arxiv.org/abs/2610.16280) asks what past runs tell us about the risks of changing an agent. [Insurable Agents](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797978) studies how an insurer can evaluate a claim when the insured supplies the evidence ([code and data](https://github.com/yzhao062/insurable-agents)).
 
+### [The Social Development of AI Agents](https://viterbi-web.usc.edu/~yzhao010/#social-development)
+
+How do people and AI agents change one another over time? We study which [past interactions](https://arxiv.org/abs/2606.02976) matter when a user’s preferences change and how [one user’s information](https://arxiv.org/abs/2604.01350) can affect an agent’s decisions for someone else.
+
 ### [The Anomaly Detection Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection)
 
 How can we find outliers when few or no examples are labeled? We build [PyOD](https://github.com/yzhao062/pyod) to run detectors, [ADBench](https://github.com/Minqi824/ADBench) to compare them, and [MetaOD](https://github.com/yzhao062/metaod) to select a detector for a new dataset. [SUOD](https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html) and [TOD](https://www.vldb.org/pvldb/vol16/p546-zhao.pdf) reduce the cost of running many detectors.
-
-**AI for Science.** Across the [natural sciences](https://arxiv.org/abs/2506.17609) and [social sciences](https://arxiv.org/abs/2601.05437), we ask what an AI model that reproduces a pattern can tell us about the process that produced it.
 
 ---
 
@@ -89,7 +91,7 @@ How can we find outliers when few or no examples are labeled? We build [PyOD](ht
 
 ## FORTIS Lab
 
-I lead the [FORTIS Lab](https://viterbi-web.usc.edu/~yzhao010/lab.html) at USC, working on AI auditing, anomaly detection, and AI for science, with a team of PhD, master's, and undergraduate researchers.
+I lead the [FORTIS Lab](https://viterbi-web.usc.edu/~yzhao010/lab.html) at USC, where PhD, master's, and undergraduate researchers study AI agent auditing, the social development of AI agents, and anomaly detection.
 
 I received the 2026 [INFORMS Design Science Award](https://www.informs.org/Recognizing-Excellence/Community-Prizes/Information-Systems-Society/The-Design-Science-Award) for my work on the open-source anomaly detection ecosystem. My research has also earned the Best Short Paper Award at ACM SIGSPATIAL, a CCC Second Prize at IEEE ICDM’s BlueSky Track, and research awards from Amazon (twice), NVIDIA, and Capital One. My lab’s support includes NSF grants, an SFF Speculation Grant, and support from the Foresight Institute, AMD, and Meta. I was selected for AAAI New Faculty Highlights and Google Cloud Research Innovators.
 
