@@ -2,6 +2,8 @@
 
 # Yue Zhao (赵越)
 
+**Learning *from* Us. Acting *for* Us. Living *with* Us.**
+
 **Creator of [PyOD](https://github.com/yzhao062/pyod) · Assistant Professor of Computer Science at USC · [FORTIS Lab](https://github.com/USC-FORTIS)**
 
 [![Google Scholar: 16.7k+ citations](https://img.shields.io/badge/Google%20Scholar-16.7k%2B%20citations-2862B0?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=zoGDYsoAAAAJ)
@@ -15,13 +17,21 @@
 
 I lead the [FORTIS Lab](https://github.com/USC-FORTIS) at the University of Southern California and serve as Associate Co-Director of the [USC Institute on Ethics and Trust in Computing](https://viterbi-web.usc.edu/~yzhao010/services.html#institutional-leadership).
 
-My current focus is **auditing AI agents**. If an agent sends a file, its log may tell us the transfer succeeded. How can we verify that the user authorized sending **that file to that recipient**?
+I study how AI learns to [detect anomalies](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection) from the data we collect, how we can [audit AI agents](https://viterbi-web.usc.edu/~yzhao010/#ecosystem) that act on our behalf, and how [people and agents shape each other’s behavior](https://viterbi-web.usc.edu/~yzhao010/#social-development) over time.
 
 I created [PyOD](https://github.com/yzhao062/pyod) to make it easy to compare outlier detectors on your own data. The open-source projects I lead or co-develop have attracted **30,000+ GitHub stars and 70 million downloads**.
 
 ## Research and Code
 
+### [The Anomaly Detection Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection)
+
+**Which detector should you use when you have no labels?** [MetaOD](https://github.com/yzhao062/metaod) recommends a detector based on how different methods performed on past datasets. Run detectors with [PyOD](https://github.com/yzhao062/pyod), use [PyGOD](https://github.com/pygod-team/pygod) for graphs, or compare methods across datasets with [ADBench](https://github.com/Minqi824/ADBench).
+
+> Researchers used PyOD in a **benchmark of 30 algorithms on satellite telemetry** from the European Space Agency’s [OPS-SAT mission](https://www.nature.com/articles/s41597-025-05035-3). [Apache Beam](https://github.com/apache/beam/blob/master/sdks/python/apache_beam/ml/anomaly/detectors/pyod_adapter.py) ships a PyOD adapter.
+
 ### [The Auditable AI Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#ecosystem)
+
+If an agent sends a file, its log may tell us the transfer succeeded. How can we verify that the user authorized sending **that file to that recipient**?
 
 | Task | Start here |
 | :--- | :--- |
@@ -35,13 +45,7 @@ For a static check before deployment, try [Agent Audit](https://github.com/Heady
 
 ### [The Social Development of AI Agents](https://viterbi-web.usc.edu/~yzhao010/#social-development)
 
-**If an assistant changes teams, which habits travel with it?** In this new direction, we study how people and agents shape one another over time. Our work on agent memory asks [what an agent should recall when a user’s preferences change](https://arxiv.org/abs/2606.02976) and [how one user’s history can affect another’s results](https://arxiv.org/abs/2604.01350).
-
-### [The Anomaly Detection Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection)
-
-**Which detector should you use when you have no labels?** [MetaOD](https://github.com/yzhao062/metaod) recommends a detector based on how different methods performed on past datasets. Run detectors with [PyOD](https://github.com/yzhao062/pyod), use [PyGOD](https://github.com/pygod-team/pygod) for graphs, or compare methods across datasets with [ADBench](https://github.com/Minqi824/ADBench).
-
-> Researchers used PyOD in a **benchmark of 30 algorithms on satellite telemetry** from the European Space Agency’s [OPS-SAT mission](https://www.nature.com/articles/s41597-025-05035-3). [Apache Beam](https://github.com/apache/beam/blob/master/sdks/python/apache_beam/ml/anomaly/detectors/pyod_adapter.py) ships a PyOD adapter.
+**If an assistant changes teams, which habits travel with it?** Our work on agent memory asks [what an agent should recall when a user’s preferences change](https://arxiv.org/abs/2606.02976) and [how one user’s history can affect another’s results](https://arxiv.org/abs/2604.01350).
 
 <details>
 <summary><b>More open-source tools and benchmarks</b></summary>
@@ -60,7 +64,7 @@ For a static check before deployment, try [Agent Audit](https://github.com/Heady
 
 - **Research.** Researchers at Germany’s central bank selected [PyOD](https://viterbi-web.usc.edu/~yzhao010/opensource.html#pyod-impact) for outlier detection in official statistics. Oak Ridge National Laboratory used LSCP to verify attack detection.
 - **Industry.** Genentech integrated [ADBench](https://viterbi-web.usc.edu/~yzhao010/opensource.html#adbench-impact) into its open-source data validation framework. OpenAI has listed PyOD among technical qualifications in job postings.
-- **Patents.** My anomaly detection tools are named or cited in [259 patents](https://viterbi-web.usc.edu/~yzhao010/opensource.html#pyod-impact).
+- **Patents.** My anomaly detection tools are named or cited in [260 patents](https://viterbi-web.usc.edu/~yzhao010/opensource.html#pyod-impact).
 - **Policy.** A U.S. Senate committee, NIST and two editions of the International AI Safety Report cite [TrustLLM](https://viterbi-web.usc.edu/~yzhao010/opensource.html#trustllm-impact), a benchmark I co-authored.
 
 [More examples and sources](https://viterbi-web.usc.edu/~yzhao010/opensource.html)
