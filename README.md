@@ -2,7 +2,7 @@
 
 # Yue Zhao (赵越)
 
-**Learning *from* Us. Acting *for* Us. Living *with* Us.**
+**Learning *from* Data. Acting *for* Us. Living *with* Us.**
 
 **Creator of [PyOD](https://github.com/yzhao062/pyod) · Assistant Professor of Computer Science at USC · [FORTIS Lab](https://github.com/USC-FORTIS)**
 
@@ -17,19 +17,19 @@
 
 I lead the [FORTIS Lab](https://github.com/USC-FORTIS) at the University of Southern California and serve as Associate Co-Director of the [USC Institute on Ethics and Trust in Computing](https://viterbi-web.usc.edu/~yzhao010/services.html#institutional-leadership).
 
-I study how AI learns to [detect anomalies](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection) from the data we collect, how we can [audit AI agents](https://viterbi-web.usc.edu/~yzhao010/#ecosystem) that act on our behalf, and how [people and agents shape each other’s behavior](https://viterbi-web.usc.edu/~yzhao010/#social-development) over time.
+AI systems learn [patterns](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection) from data. When we entrust them to act on what they learn, they can [reshape our behavior](https://viterbi-web.usc.edu/~yzhao010/#social-development) and, in turn, the data we generate. My research explores this feedback loop, with a focus on **[auditing AI agents](https://viterbi-web.usc.edu/~yzhao010/#ecosystem)**.
 
 I created [PyOD](https://github.com/yzhao062/pyod) to make it easy to compare outlier detectors on your own data. The open-source projects I lead or co-develop have attracted **30,000+ GitHub stars and 70 million downloads**.
 
 ## Research and Code
 
-### [The Anomaly Detection Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection)
+### [Anomaly Detection](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection)
 
 **Which detector should you use when you have no labels?** [MetaOD](https://github.com/yzhao062/metaod) recommends a detector based on how different methods performed on past datasets. Run detectors with [PyOD](https://github.com/yzhao062/pyod), use [PyGOD](https://github.com/pygod-team/pygod) for graphs, or compare methods across datasets with [ADBench](https://github.com/Minqi824/ADBench).
 
 > Researchers used PyOD in a **benchmark of 30 algorithms on satellite telemetry** from the European Space Agency’s [OPS-SAT mission](https://www.nature.com/articles/s41597-025-05035-3). [Apache Beam](https://github.com/apache/beam/blob/master/sdks/python/apache_beam/ml/anomaly/detectors/pyod_adapter.py) ships a PyOD adapter.
 
-### [The Auditable AI Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#ecosystem)
+### [Auditable AI Systems](https://viterbi-web.usc.edu/~yzhao010/#ecosystem) · Current Focus
 
 If an agent sends a file, its log may tell us the transfer succeeded. How can we verify that the user authorized sending **that file to that recipient**?
 
